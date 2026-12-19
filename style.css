@@ -1619,11 +1619,6 @@ body.night-mode .start-paint-link:hover {
   text-decoration: none;
 }
 
-.banner-actions a + a {
-  background: #153f85;
-  color: #fff;
-}
-
 .banner-actions a:hover,
 .project-link:hover {
   text-decoration: underline;
@@ -1678,14 +1673,6 @@ body.night-mode .featured-card span:last-child {
   color: #c7d6e9;
 }
 
-.featured-experience {
-  cursor: default;
-}
-
-.project-feature .project-summary {
-  cursor: default;
-}
-
 .project-feature .project-details p + p {
   margin-top: 8px;
 }
@@ -1717,13 +1704,14 @@ body.night-mode .project-details a {
   outline-offset: 2px;
 }
 
-.project-feature:target,
+.project-card:target,
+.project-notes .panel:target,
 #ville-de-montreal:target {
   outline: 2px solid #4a91ec;
   outline-offset: 3px;
 }
 
-#coordonnees,
+.project-notes .panel[id],
 .project-card[id],
 #ville-de-montreal {
   scroll-margin-top: 16px;

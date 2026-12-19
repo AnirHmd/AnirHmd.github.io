@@ -49,7 +49,6 @@ window.portfolioTranslations = {
   "Profil et compétences": "Profile and skills",
   "Mon parcours professionnel": "My professional experience",
   "Mes réalisations": "My work",
-  "Me contacter": "Contact me",
   "Mon GitHub": "My GitHub",
   "Mon LinkedIn": "My LinkedIn",
   "Mon profil": "My profile",
@@ -114,7 +113,6 @@ window.portfolioTranslations = {
   "Automatisation du reporting et tableaux de bord Power BI pour le suivi du parc informatique municipal.": "Reporting automation and Power BI dashboards to monitor the city’s device fleet.",
   "Application Android de numérisation de reçus adaptée au Canada et au Québec.": "Android receipt scanning app adapted for Canada and Quebec.",
   "Projet d’équipe à l’UQAM pour lire les règles de stationnement sur une carte de Montréal.": "UQAM team project for reading parking rules on an interactive map of Montréal.",
-  "Mon stage de huit mois à la Ville de Montréal m’a amené à automatiser des flux de données, à créer des tableaux de bord décisionnels et à travailler sur la gestion des terminaux. Mes projets Android prolongent ce travail sur des problèmes du quotidien.": "During my eight-month internship at the City of Montréal, I automated data workflows, built dashboards and worked on endpoint management. My Android projects apply those skills to everyday problems.",
   "Janvier 2024 — Décembre 2026": "January 2024 — December 2026",
   "Cours terminés · Diplomation en attente": "Coursework completed · Degree conferral pending",
   "Démarrage en cours…": "Starting…",
@@ -140,5 +138,16 @@ window.portfolioTranslations = {
   "Script Python qui interroge l'API AJAX de l'UQAM pour détecter les places libres. Exécution planifiée avec GitHub Actions et envoi d’un courriel via SMTP lorsqu’une vérification détecte une place libre.": "Python script that checks UQAM’s AJAX API for open course seats. It runs on a GitHub Actions schedule and sends an SMTP email when a check detects an available seat.",
   "Projet personnel · Conception": "Personal project · Design stage",
   "Conception d’une plateforme de gestion locative": "Design of a rental management platform",
-  "Voir les spécifications de RentIA": "View the RentIA specifications"
+  "Voir les spécifications de RentIA": "View the RentIA specifications",
+  "Je m’intéresse à l’analyse TI, à l’automatisation et au développement logiciel. J’aime comprendre les besoins des utilisateurs, structurer les données et concevoir des outils qui simplifient leur travail. Mes expériences et mes projets couvrent l’intelligence d’affaires, les environnements TI et le développement d’applications Android.": "I’m interested in IT analysis, automation and software development. I like understanding what users need, organizing data and building tools that make their work easier. My experience and projects span business intelligence, IT systems and Android app development.",
+  "Voir ParkMTL sur GitLab (accès UQAM requis)": "View ParkMTL on GitLab (UQAM access required)",
+  "Voir la fiche technique de Halma": "View the Halma project notes",
+  "Voir la fiche technique du moniteur UQAM": "View the UQAM Course Monitor project notes",
+  "Fiches techniques": "Project notes",
+  "Fiches techniques • Anir Hamdaoui": "Project notes • Anir Hamdaoui",
+  "Retour aux projets": "Back to projects",
+  "Le projet universitaire consistait à réaliser un jeu de plateau en Java avec des adversaires automatisés. L’architecture orientée objet permettait d’intégrer plusieurs stratégies de jeu, dont une stratégie pseudo-aléatoire et une fondée sur le classement des coups.": "The university project was a Java board game with automated opponents. Its object-oriented architecture supported multiple playing strategies, including a pseudorandom strategy and one based on ranking moves.",
+  "Le pipeline GitLab CI/CD utilisait Maven pour la compilation et les tests unitaires et d’intégration. JaCoCo mesurait la couverture du code et Javadoc produisait la documentation technique.": "The GitLab CI/CD pipeline used Maven for builds and unit and integration tests. JaCoCo measured code coverage and Javadoc generated the technical documentation.",
+  "Le script automatise la vérification des places disponibles dans les cours de l’UQAM. À chaque exécution planifiée, il interroge l’API AJAX de l’université pour obtenir l’état des places.": "This script automates checks for available seats in UQAM courses. On each scheduled run, it queries the university’s AJAX API for seat availability.",
+  "GitHub Actions déclenche les vérifications et SMTP envoie un courriel lorsqu’une place est détectée. Le délai de détection dépend de la fréquence des vérifications.": "GitHub Actions triggers the checks, and SMTP sends an email when a seat is detected. Detection time depends on how often the checks run."
 };

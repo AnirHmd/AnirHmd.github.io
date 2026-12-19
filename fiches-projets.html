@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#245edb">
+    <meta name="description" content="Portfolio d'Anir Hamdaoui — informatique, génie logiciel et analyse TI.">
+    <title>
+      Fiches techniques • Anir Hamdaoui
+    </title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css?v=20261219-2">
+  </head>
+  <body data-page="projets">
+    <div class="desktop">
+      <!-- Les trois raccourcis du bureau constituent la navigation principale. -->
+      <header class="desktop-icons" aria-label="Navigation principale">
+        <a class="desktop-icon" href="index.html">
+          <span class="icon-screen" aria-hidden="true">
+            🏠
+          </span>
+          <span>
+            Accueil
+          </span>
+        </a>
+        <a class="desktop-icon" href="experience.html">
+          <span class="icon-folder" aria-hidden="true">
+            💼
+          </span>
+          <span>
+            Expérience
+          </span>
+        </a>
+        <a class="desktop-icon active" href="projets.html" aria-current="page">
+          <span class="icon-folder" aria-hidden="true">
+            💻
+          </span>
+          <span>
+            Projets
+          </span>
+        </a>
+      </header>
+      <!-- Contenu affiché dans la fenêtre Windows XP. -->
+      <main class="window main-window" id="main-content">
+        <div class="titlebar">
+          <span class="title-icon" aria-hidden="true">
+            💻
+          </span>
+                    <span class="title">
+            Projets — Anir Hamdaoui
+          </span>
+          <div class="window-buttons" aria-label="Commandes de la fenêtre">
+            <span class="window-control" aria-hidden="true">_</span>
+            <span class="window-control" aria-hidden="true">□</span>
+            <button class="window-control close-button" type="button" aria-label="Fermer le site">×</button>
+          </div>
+        </div>
+        <div class="address-bar">
+          <span>
+            Adresse
+          </span>
+          <div>
+            📁 Mon ordinateur / Anir Hamdaoui / Projets
+          </div>
+          <span class="go" aria-hidden="true">
+            ↗
+          </span>
+        </div>
+        <div class="window-body">
+          <div class="page-heading">
+            <span class="page-mark" aria-hidden="true">💻</span>
+            <div>
+              <h1>Fiches techniques</h1>
+              <a class="project-link" href="projets.html">Retour aux projets</a>
+            </div>
+          </div>
+          <div class="experience-list project-notes">
+            <section class="panel" id="halma">
+              <h2>Halma</h2>
+              <p>Le projet universitaire consistait à réaliser un jeu de plateau en Java avec des adversaires automatisés. L’architecture orientée objet permettait d’intégrer plusieurs stratégies de jeu, dont une stratégie pseudo-aléatoire et une fondée sur le classement des coups.</p>
+              <p>Le pipeline GitLab CI/CD utilisait Maven pour la compilation et les tests unitaires et d’intégration. JaCoCo mesurait la couverture du code et Javadoc produisait la documentation technique.</p>
+            </section>
+            <section class="panel" id="uqam-course-monitor">
+              <h2>UQAM Course Monitor</h2>
+              <p>Le script automatise la vérification des places disponibles dans les cours de l’UQAM. À chaque exécution planifiée, il interroge l’API AJAX de l’université pour obtenir l’état des places.</p>
+              <p>GitHub Actions déclenche les vérifications et SMTP envoie un courriel lorsqu’une place est détectée. Le délai de détection dépend de la fréquence des vérifications.</p>
+            </section>
+          </div>
+        </div>
+        <div class="statusbar">
+          <span>
+            Projets
+          </span>
+          <span>
+            Portfolio d'Anir Hamdaoui
+          </span>
+        </div>
+      </main>
+    </div>
+    <!-- Barre des tâches persistante et horloge locale. -->
+    <footer class="taskbar">
+      <button class="start-button" type="button" aria-expanded="false" aria-controls="start-menu">
+        <img src="windows-xp-logo.png" alt="" width="27" height="27">
+        démarrer
+      </button>
+      <div class="task-item">
+        <span aria-hidden="true">
+          💻
+        </span>
+        Projets
+      </div>
+      <div class="task-spacer">
+      </div>
+      <span class="tray" id="clock" aria-label="Heure et date actuelles">
+      </span>
+    </footer>
+    <!-- Navigation secondaire ouverte par le bouton Démarrer. -->
+    <!-- Menu Démarrer inspiré de Windows XP. -->
+    <div class="start-menu" id="start-menu" hidden>
+      <div class="start-head">
+        <img src="portrait-web.jpg" alt="Portrait d'Anir Hamdaoui" width="52" height="52">
+        <div>
+          <strong>Anir Hamdaoui</strong>
+          <span>Portfolio personnel</span>
+        </div>
+      </div>
+      <div class="start-menu-columns">
+        <nav class="start-primary" aria-label="Pages du portfolio">
+          <a href="index.html"><span class="start-icon">🏠</span><span><strong>Accueil</strong><small>Profil et compétences</small></span></a>
+          <a href="experience.html"><span class="start-icon">💼</span><span><strong>Expérience</strong><small>Mon parcours professionnel</small></span></a>
+          <a href="projets.html"><span class="start-icon">💻</span><span><strong>Projets</strong><small>Mes réalisations</small></span></a>
+        </nav>
+        <nav class="start-secondary" aria-label="Liens personnels">
+          <a href="https://github.com/AnirHmd" target="_blank" rel="noopener noreferrer">⌨️ <span>Mon GitHub</span></a>
+          <a href="https://linkedin.com/in/anirhamdaoui" target="_blank" rel="noopener noreferrer">🤝 <span>Mon LinkedIn</span></a>
+          <a href="mailto:anirhamdaouii@gmail.com">📧 <span>Courriel</span></a>
+        </nav>
+      </div>
+      <div class="start-foot">
+        <span class="start-foot-hint">Windows XP Professionnel</span>
+        <div class="start-actions">
+          <button class="language-button" type="button" data-language-toggle aria-label="Switch to English">
+            <span aria-hidden="true">🌐</span><span class="language-label">English</span>
+          </button>
+          <button class="night-mode-button" type="button" data-theme-toggle aria-pressed="false">
+            <span class="night-icon" aria-hidden="true">☾</span>
+            <span class="theme-label">Mode nuit</span>
+          </button>
+          <button class="power-button" type="button" data-shutdown>
+            <span class="power-icon" aria-hidden="true">⏻</span>
+            Arrêter
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Écran volontairement infini déclenché par Arrêter. -->
+    <div class="xp-update-screen" id="xp-update-screen" hidden role="dialog" aria-modal="true" aria-labelledby="update-title">
+      <div class="update-panel">
+        <img src="windows-xp-logo.png" alt="" width="92" height="92">
+        <p class="update-brand">Microsoft Windows <strong>xp</strong></p>
+        <h2 id="update-title">Installation des mises à jour...</h2>
+        <p>Veuillez patienter pendant que Windows installe les mises à jour.</p>
+        <div class="update-progress" aria-label="Installation en cours"><span></span></div>
+        <small>N'éteignez pas votre ordinateur.</small>
+      </div>
+    </div>
+    <script src="translations.js?v=20261219-2" defer></script>
+    <script src="app.js?v=20261219" defer>
+    </script>
+    <script src="extras.js" defer></script>
+  </body>
+</html>

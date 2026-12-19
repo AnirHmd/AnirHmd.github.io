@@ -9,7 +9,7 @@
       Projets • Anir Hamdaoui
     </title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css?v=20261219">
+    <link rel="stylesheet" href="style.css?v=20261219-2">
   </head>
   <body data-page="projets">
     <div class="desktop">
@@ -85,53 +85,60 @@
           </div>
 
           <div class="project-grid">
-            <article class="project-card project-feature" id="pocket-walley" aria-labelledby="pocket-title">
-              <div class="card-summary project-summary">
+            <article class="project-card expandable-card project-feature" id="pocket-walley" aria-labelledby="pocket-title">
+              <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration pocket" aria-hidden="true"><span class="project-glyph">🧾</span></span>
-                <div class="project-preview">
+                <span class="project-preview">
                   <span class="type-tag">Projet personnel · Android</span>
-                  <h2 class="card-title" id="pocket-title">Pocket Walley</h2>
-                  <p class="project-subtitle">Numériser ses reçus et suivre ses dépenses</p>
+                  <strong class="card-title" id="pocket-title">Pocket Walley</strong>
+                  <span class="project-subtitle">Numériser ses reçus et suivre ses dépenses</span>
+                  <span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span>
+                </span>
+              </button>
+              <div class="card-details">
+                <div class="card-details-inner project-details">
+                  <p>L’application transforme une photo de reçu en données d’achat que l’utilisateur peut vérifier, corriger et retrouver dans son historique. La reconnaissance de texte et le stockage fonctionnent sur l’appareil.</p>
+                  <p>J’ai adapté la version Android au Canada et au Québec : interface bilingue, devise CAD, lecture des taxes TPS/TVQ et premières règles de lecture pour des enseignes canadiennes.</p>
+                  <p>Adaptation du projet libre de Jaime Barreto / JBGSoft <a href="https://github.com/jaimebg/CestApp">CestApp</a> (MIT).</p>
+                  <div class="tag-row"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>ML Kit</span><span>SQLite</span></div>
+                  <a class="project-link" href="https://github.com/AnirHmd/Pocket-Walley">Voir Pocket Walley sur GitHub</a>
                 </div>
               </div>
-              <div class="project-details">
-                <p>L’application transforme une photo de reçu en données d’achat que l’utilisateur peut vérifier, corriger et retrouver dans son historique. La reconnaissance de texte et le stockage fonctionnent sur l’appareil.</p>
-                <p>J’ai adapté la version Android au Canada et au Québec : interface bilingue, devise CAD, lecture des taxes TPS/TVQ et premières règles de lecture pour des enseignes canadiennes.</p>
-                <p>Adaptation du projet libre de Jaime Barreto / JBGSoft <a href="https://github.com/jaimebg/CestApp">CestApp</a> (MIT).</p>
-                <div class="tag-row"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>ML Kit</span><span>SQLite</span></div>
-                <a class="project-link" href="https://github.com/AnirHmd/Pocket-Walley">Voir Pocket Walley sur GitHub</a>
-              </div>
             </article>
-            <article class="project-card project-feature" id="parkmtl" aria-labelledby="parkmtl-title">
-              <div class="card-summary project-summary">
+            <article class="project-card expandable-card project-feature" id="parkmtl" aria-labelledby="parkmtl-title">
+              <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration park" aria-hidden="true"><span class="project-glyph">🅿️</span></span>
-                <div class="project-preview">
+                <span class="project-preview">
                   <span class="type-tag">Projet universitaire · Équipe de six · Automne 2026</span>
-                  <h2 class="card-title" id="parkmtl-title">ParkMTL</h2>
-                  <p class="project-subtitle">Application Android d’aide au stationnement à Montréal</p>
+                  <strong class="card-title" id="parkmtl-title">ParkMTL</strong>
+                  <span class="project-subtitle">Application Android d’aide au stationnement à Montréal</span>
+                  <span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span>
+                </span>
+              </button>
+              <div class="card-details">
+                <div class="card-details-inner project-details">
+                  <p>Notre équipe a développé une carte qui présente les statuts de stationnement, les restrictions applicables et le temps restant. L’application permet aussi de configurer un rappel Android.</p>
+                  <p>J’ai contribué au traitement des données ouvertes municipales, à l’interprétation des horaires et restrictions, et à l’intégration des règles sur la carte. J’ai aussi participé à la validation des données du secteur pilote et aux tests.</p>
+                  <div class="tag-row"><span>Kotlin</span><span>Jetpack Compose</span><span>MapLibre</span><span>Python</span><span>GitLab CI/CD</span></div>
+                  <a class="project-link" href="https://gitlab.info.uqam.ca/chikh.lyes/inm5151-gr20-a2026-equipe5">Voir ParkMTL sur GitLab (accès UQAM requis)</a>
                 </div>
               </div>
-              <div class="project-details">
-                <p>Notre équipe a développé une carte qui présente les statuts de stationnement, les restrictions applicables et le temps restant. L’application permet aussi de configurer un rappel Android.</p>
-                <p>J’ai contribué au traitement des données ouvertes municipales, à l’interprétation des horaires et restrictions, et à l’intégration des règles sur la carte. J’ai aussi participé à la validation des données du secteur pilote et aux tests.</p>
-                <div class="tag-row"><span>Kotlin</span><span>Jetpack Compose</span><span>MapLibre</span><span>Python</span><span>GitLab CI/CD</span></div>
-              </div>
             </article>
-            <article class="project-card expandable-card">
+            <article class="project-card expandable-card" id="halma">
               <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration halma" aria-hidden="true"><span class="project-glyph">🎮</span></span>
                 <span class="project-preview"><span class="type-tag">Projet universitaire · UQÀM</span><strong class="card-title">Halma</strong><span class="project-subtitle">Jeu de plateau avec intelligences artificielles</span><span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span></span>
               </button>
-              <div class="card-details"><div class="card-details-inner project-details"><p>Architecture orientée objet en Java avec plusieurs profils d'IA, dont des stratégies triées et pseudo-aléatoires. Intégration continue avec GitLab CI/CD et Maven, tests unitaires et d'intégration, couverture JaCoCo et documentation Javadoc.</p><div class="tag-row"><span>Java</span><span>IA</span><span>GitLab CI/CD</span><span>Maven</span><span>JaCoCo</span></div></div></div>
+              <div class="card-details"><div class="card-details-inner project-details"><p>Architecture orientée objet en Java avec plusieurs profils d'IA, dont des stratégies triées et pseudo-aléatoires. Intégration continue avec GitLab CI/CD et Maven, tests unitaires et d'intégration, couverture JaCoCo et documentation Javadoc.</p><div class="tag-row"><span>Java</span><span>IA</span><span>GitLab CI/CD</span><span>Maven</span><span>JaCoCo</span></div><a class="project-link" href="fiches-projets.html#halma">Voir la fiche technique de Halma</a></div></div>
             </article>
-            <article class="project-card expandable-card">
+            <article class="project-card expandable-card" id="uqam-course-monitor">
               <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration monitor" aria-hidden="true"><span class="project-glyph">&gt;_</span></span>
                 <span class="project-preview"><span class="type-tag">Projet personnel · Automatisation</span><strong class="card-title">UQAM Course Monitor</strong><span class="project-subtitle">Surveillance des places disponibles</span><span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span></span>
               </button>
-              <div class="card-details"><div class="card-details-inner project-details"><p>Script Python qui interroge l'API AJAX de l'UQAM pour détecter les places libres. Exécution planifiée avec GitHub Actions et envoi d’un courriel via SMTP lorsqu’une vérification détecte une place libre.</p><div class="tag-row"><span>Python</span><span>API AJAX</span><span>GitHub Actions</span><span>SMTP</span></div></div></div>
+              <div class="card-details"><div class="card-details-inner project-details"><p>Script Python qui interroge l'API AJAX de l'UQAM pour détecter les places libres. Exécution planifiée avec GitHub Actions et envoi d’un courriel via SMTP lorsqu’une vérification détecte une place libre.</p><div class="tag-row"><span>Python</span><span>API AJAX</span><span>GitHub Actions</span><span>SMTP</span></div><a class="project-link" href="fiches-projets.html#uqam-course-monitor">Voir la fiche technique du moniteur UQAM</a></div></div>
             </article>
-            <article class="project-card expandable-card">
+            <article class="project-card expandable-card" id="rentia">
               <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration rentia" aria-hidden="true"><span class="project-glyph">🏢</span></span>
                 <span class="project-preview"><span class="type-tag">Projet personnel · Conception</span><strong class="card-title">RentIA</strong><span class="project-subtitle">Conception d’une plateforme de gestion locative</span><span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span></span>
@@ -217,7 +224,7 @@
         <small>N'éteignez pas votre ordinateur.</small>
       </div>
     </div>
-    <script src="translations.js?v=20261219" defer></script>
+    <script src="translations.js?v=20261219-2" defer></script>
     <script src="app.js?v=20261219" defer>
     </script>
     <script src="extras.js" defer></script>

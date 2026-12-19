@@ -9,7 +9,7 @@
       Expérience • Anir Hamdaoui
     </title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css?v=20261219">
+    <link rel="stylesheet" href="style.css?v=20261219-2">
   </head>
   <body data-page="experience">
     <div class="desktop">
@@ -85,22 +85,29 @@
           </div>
           <!-- Expériences techniques et professionnelles. -->
           <div class="experience-list">
-            <article class="experience-card" id="ville-de-montreal" aria-labelledby="ville-title">
-              <div class="card-summary featured-experience">
-                <div class="summary-copy">
+            <article class="experience-card expandable-card" id="ville-de-montreal" aria-labelledby="ville-title">
+              <button class="card-summary" type="button" data-expand-card aria-expanded="false">
+                <span class="summary-copy">
                   <span class="type-tag">Analyse TI · BI</span>
-                  <h2 class="card-title" id="ville-title">Stagiaire analyste TI</h2>
+                  <strong class="card-title" id="ville-title">Stagiaire analyste TI</strong>
                   <span class="company">Ville de Montréal · Direction des technologies de l’information</span>
+                </span>
+                <span class="summary-meta">
+                  <span class="date-tag">Janvier — Août 2026</span>
+                  <span class="toggle-cue">Plus d'informations <b aria-hidden="true">⌄</b></span>
+                </span>
+              </button>
+              <div class="card-details">
+                <div class="card-details-inner">
+                  <ul>
+                    <li>J’ai conçu Omnissa Bridge pour relier Omnissa Intelligence à Power BI, Excel et Power Query via une API REST et automatiser l’actualisation des rapports auparavant alimentés par des imports manuels.</li>
+                    <li>J’ai publié des tableaux de bord Power BI pour suivre la migration Windows 11, la conformité BIOS/UEFI et le cycle de vie des appareils mobiles.</li>
+                    <li>J’ai développé des flux Power Query (M) pour normaliser et dédoublonner les données d’inventaire, puis les modéliser dans Power BI Service.</li>
+                    <li>J’ai organisé les flottes iOS et Android dans Workspace ONE et migré des scripts WMIC vers PowerShell CIM, avec validation sur un groupe pilote.</li>
+                  </ul>
+                  <div class="tag-row"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Workspace ONE</span><span>PowerShell</span></div>
                 </div>
-                <span class="date-tag">Janvier — Août 2026</span>
               </div>
-              <ul>
-                <li>J’ai conçu Omnissa Bridge pour relier Omnissa Intelligence à Power BI, Excel et Power Query via une API REST et automatiser l’actualisation des rapports auparavant alimentés par des imports manuels.</li>
-                <li>J’ai publié des tableaux de bord Power BI pour suivre la migration Windows 11, la conformité BIOS/UEFI et le cycle de vie des appareils mobiles.</li>
-                <li>J’ai développé des flux Power Query (M) pour normaliser et dédoublonner les données d’inventaire, puis les modéliser dans Power BI Service.</li>
-                <li>J’ai organisé les flottes iOS et Android dans Workspace ONE et migré des scripts WMIC vers PowerShell CIM, avec validation sur un groupe pilote.</li>
-              </ul>
-              <div class="tag-row"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Workspace ONE</span><span>PowerShell</span></div>
             </article>
             <article class="experience-card expandable-card">
               <button class="card-summary" type="button" data-expand-card aria-expanded="false">
@@ -212,7 +219,7 @@
         <small>N'éteignez pas votre ordinateur.</small>
       </div>
     </div>
-    <script src="translations.js?v=20261219" defer></script>
+    <script src="translations.js?v=20261219-2" defer></script>
     <script src="app.js?v=20261219" defer>
     </script>
     <script src="extras.js" defer></script>
