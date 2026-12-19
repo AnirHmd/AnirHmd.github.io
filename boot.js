@@ -1,28 +1,35 @@
-// Le démarrage XP se lance uniquement depuis le menu Démarrer de l’accueil.
-const bootDialog = document.querySelector('.boot-screen');
-const bootButton = document.querySelector('[data-boot]');
-let bootSound;
-let bootTimer;
+// Démarrage XP court et skippable à la première ouverture de l’accueil.
+(() => {
+  const locationParams = new URLSearchParams(window.location.search);
+  if (locationParams.get('skipIntro') === '1') return;
 
-bootButton.addEventListener('click', () => {
-  closeStartMenu();
-  bootDialog.showModal();
+  try {
+    const key = 'portfolio-startup-seen';
+    if (sessionStorage.getItem(key) === '1') return;
+    sessionStorage.setItem(key, '1');
+  } catch {
+    // En l’absence de stockage, éviter de rejouer le démarrage en revenant d’une autre page.
+    if (document.referrer.startsWith(window.location.origin + '/')) return;
+  }
 
-  bootTimer = window.setTimeout(() => bootDialog.close(), 2200);
+  const dialog = document.querySelector('.boot-screen');
+  const skipButton = dialog.querySelector('.boot-skip');
+  let sound;
+
+  dialog.showModal();
+  const timer = window.setTimeout(() => dialog.close(), 2200);
+  skipButton.addEventListener('click', () => dialog.close(), { once: true });
+
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    bootSound ??= new Audio('windows-xp-startup.wav');
-    bootSound.volume = 0.5;
-    void bootSound.play().catch(() => {});
+    sound = new Audio();
+    sound.preload = 'none';
+    sound.src = 'windows-xp-startup.wav';
+    sound.volume = 0.5;
+    void sound.play().catch(() => {});
   }
-});
 
-bootDialog.querySelector('.boot-skip').addEventListener('click', () => bootDialog.close());
-
-bootDialog.addEventListener('close', () => {
-  window.clearTimeout(bootTimer);
-  if (bootSound) {
-    bootSound.pause();
-    bootSound.currentTime = 0;
-  }
-  startButton.focus();
-});
+  dialog.addEventListener('close', () => {
+    window.clearTimeout(timer);
+    sound?.pause();
+  }, { once: true });
+})();
