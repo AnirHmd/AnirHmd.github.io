@@ -9,14 +9,13 @@
       Accueil • Anir Hamdaoui
     </title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <script src="boot.js?v=15"></script>
-    <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="style.css">
   </head>
   <body data-page="accueil">
     <div class="desktop">
       <!-- Navigation principale. -->
       <header class="desktop-icons" aria-label="Navigation principale">
-        <a class="desktop-icon active" href="index.html?skipIntro=1" aria-current="page">
+        <a class="desktop-icon active" href="index.html" aria-current="page">
           <span class="icon-screen" aria-hidden="true">
             🏠
           </span>
@@ -81,16 +80,39 @@
                 </em>
               </h1>
               <p>
-                Finissant au baccalauréat en informatique et génie logiciel
+                Analyste TI · Automatisation, systèmes et intelligence d’affaires
                 <br>
-                UQÀM · Montréal, Québec
+                Baccalauréat en informatique et génie logiciel à l’UQAM · Cours terminés en décembre 2026
               </p>
+              <div class="banner-actions">
+                <a href="projets.html">Voir mes projets</a>
+                <a href="#coordonnees">Me contacter</a>
+              </div>
             </div>
             <div class="avatar">
-              <img src="portrait.jpg" alt="Portrait d'Anir Hamdaoui" width="170" height="170">
+              <img src="portrait-web.jpg" alt="Portrait d'Anir Hamdaoui" width="170" height="170">
             </div>
           </div>
-          <!-- Présentation, compétences et informations personnelles... -->
+          <section class="featured" aria-labelledby="featured-title">
+            <h2 id="featured-title">À la une</h2>
+            <div class="featured-grid">
+              <a class="featured-card" href="experience.html#ville-de-montreal">
+                <span aria-hidden="true">💼</span>
+                <strong>Ville de Montréal</strong>
+                <span>Automatisation du reporting et tableaux de bord Power BI pour le suivi du parc informatique municipal.</span>
+              </a>
+              <a class="featured-card" href="projets.html#pocket-walley">
+                <span aria-hidden="true">🧾</span>
+                <strong>Pocket Walley</strong>
+                <span>Application Android de numérisation de reçus adaptée au Canada et au Québec.</span>
+              </a>
+              <a class="featured-card" href="projets.html#parkmtl">
+                <span aria-hidden="true">🅿️</span>
+                <strong>ParkMTL</strong>
+                <span>Projet d’équipe à l’UQAM pour lire les règles de stationnement sur une carte de Montréal.</span>
+              </a>
+            </div>
+          </section>
           <div class="home-grid">
             <div class="main-column">
               <section class="panel">
@@ -101,7 +123,7 @@
                   À propos
                 </h2>
                 <p>
-                  Je m'intéresse au développement logiciel, à l'analyse de données et aux systèmes TI. Mon parcours combine la conception d'applications, l'automatisation et la création de tableaux de bord utiles à la prise de décision.
+                  Mon stage de huit mois à la Ville de Montréal m’a amené à automatiser des flux de données, à créer des tableaux de bord décisionnels et à travailler sur la gestion des terminaux. Mes projets Android prolongent ce travail sur des problèmes du quotidien.
                 </p>
               </section>
               <section class="panel">
@@ -155,7 +177,7 @@
                 </div>
               </section>
             </div>
-            <aside class="side-column">
+            <aside id="coordonnees" class="side-column">
               <section class="panel">
                 <h2>
                   <span class="section-icon">
@@ -255,8 +277,9 @@
                       Université du Québec à Montréal (UQÀM)
                     </span>
                     <small>
-                      Hiver 2024 — Automne 2026
+                      Janvier 2024 — Décembre 2026
                     </small>
+                    <small>Cours terminés · Diplomation en attente</small>
                   </article>
                   <article>
                     <strong>
@@ -327,7 +350,7 @@
     <!-- Menu Démarrer inspiré de Windows XP. -->
     <div class="start-menu" id="start-menu" hidden>
       <div class="start-head">
-        <img src="portrait.jpg" alt="Portrait d'Anir Hamdaoui" width="52" height="52">
+        <img src="portrait-web.jpg" alt="Portrait d'Anir Hamdaoui" width="52" height="52">
         <div>
           <strong>Anir Hamdaoui</strong>
           <span>Portfolio personnel</span>
@@ -335,9 +358,13 @@
       </div>
       <div class="start-menu-columns">
         <nav class="start-primary" aria-label="Pages du portfolio">
-          <a href="index.html?skipIntro=1"><span class="start-icon">🏠</span><span><strong>Accueil</strong><small>Profil et compétences</small></span></a>
+          <a href="index.html"><span class="start-icon">🏠</span><span><strong>Accueil</strong><small>Profil et compétences</small></span></a>
           <a href="experience.html"><span class="start-icon">💼</span><span><strong>Expérience</strong><small>Mon parcours professionnel</small></span></a>
           <a href="projets.html"><span class="start-icon">💻</span><span><strong>Projets</strong><small>Mes réalisations</small></span></a>
+          <button class="start-paint-link" type="button" data-boot>
+            <span class="start-icon" aria-hidden="true">🖥️</span>
+            <span><strong>Rejouer le démarrage</strong></span>
+          </button>
         </nav>
         <nav class="start-secondary" aria-label="Liens personnels">
           <a href="https://github.com/AnirHmd" target="_blank" rel="noopener noreferrer">⌨️ <span>Mon GitHub</span></a>
@@ -376,6 +403,20 @@
     <script src="translations.js" defer></script>
     <script src="app.js" defer>
     </script>
-    <script src="extras.js" defer></script>
+    <dialog class="boot-screen" aria-labelledby="boot-status">
+    <div class="boot-top-line" aria-hidden="true"></div>
+    <div class="boot-content">
+      <div class="boot-brand" aria-hidden="true">
+        <img src="windows-xp-logo.png" alt="" width="82" height="82">
+        <div><span>Anir</span><strong>Windows <em>xp</em></strong></div>
+      </div>
+      <div class="boot-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="boot-message" id="boot-status">Démarrage en cours…</p>
+      <button class="boot-skip" type="button" autofocus>Passer</button>
+    </div>
+    <div class="boot-bottom-line" aria-hidden="true"></div>
+  </dialog>
+  <script src="extras.js" defer></script>
+  <script src="boot.js" defer></script>
   </body>
 </html>

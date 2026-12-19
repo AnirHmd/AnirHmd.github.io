@@ -15,7 +15,7 @@
     <div class="desktop">
       <!-- Les trois raccourcis du bureau constituent la navigation principale. -->
       <header class="desktop-icons" aria-label="Navigation principale">
-        <a class="desktop-icon" href="index.html?skipIntro=1">
+        <a class="desktop-icon" href="index.html">
           <span class="icon-screen" aria-hidden="true">
             🏠
           </span>
@@ -83,8 +83,40 @@
               </p>
             </div>
           </div>
-          <!-- Projets tirés du CV. -->
+
           <div class="project-grid">
+            <article class="project-card project-feature" id="pocket-walley" aria-labelledby="pocket-title">
+              <div class="card-summary project-summary">
+                <span class="project-illustration pocket" aria-hidden="true"><span class="project-glyph">🧾</span></span>
+                <div class="project-preview">
+                  <span class="type-tag">Projet personnel · Android</span>
+                  <h2 class="card-title" id="pocket-title">Pocket Walley</h2>
+                  <p class="project-subtitle">Numériser ses reçus et suivre ses dépenses</p>
+                </div>
+              </div>
+              <div class="project-details">
+                <p>L’application transforme une photo de reçu en données d’achat que l’utilisateur peut vérifier, corriger et retrouver dans son historique. La reconnaissance de texte et le stockage fonctionnent sur l’appareil.</p>
+                <p>J’ai adapté la version Android au Canada et au Québec : interface bilingue, devise CAD, lecture des taxes TPS/TVQ et premières règles de lecture pour des enseignes canadiennes.</p>
+                <p>Adaptation du projet libre de Jaime Barreto / JBGSoft <a href="https://github.com/jaimebg/CestApp">CestApp</a> (MIT).</p>
+                <div class="tag-row"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>ML Kit</span><span>SQLite</span></div>
+                <a class="project-link" href="https://github.com/AnirHmd/Pocket-Walley">Voir Pocket Walley sur GitHub</a>
+              </div>
+            </article>
+            <article class="project-card project-feature" id="parkmtl" aria-labelledby="parkmtl-title">
+              <div class="card-summary project-summary">
+                <span class="project-illustration park" aria-hidden="true"><span class="project-glyph">🅿️</span></span>
+                <div class="project-preview">
+                  <span class="type-tag">Projet universitaire · Équipe de six · Automne 2026</span>
+                  <h2 class="card-title" id="parkmtl-title">ParkMTL</h2>
+                  <p class="project-subtitle">Application Android d’aide au stationnement à Montréal</p>
+                </div>
+              </div>
+              <div class="project-details">
+                <p>Notre équipe a développé une carte qui présente les statuts de stationnement, les restrictions applicables et le temps restant. L’application permet aussi de configurer un rappel Android.</p>
+                <p>J’ai contribué au traitement des données ouvertes municipales, à l’interprétation des horaires et restrictions, et à l’intégration des règles sur la carte. J’ai aussi participé à la validation des données du secteur pilote et aux tests.</p>
+                <div class="tag-row"><span>Kotlin</span><span>Jetpack Compose</span><span>MapLibre</span><span>Python</span><span>GitLab CI/CD</span></div>
+              </div>
+            </article>
             <article class="project-card expandable-card">
               <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration halma" aria-hidden="true"><span class="project-glyph">🎮</span></span>
@@ -97,14 +129,14 @@
                 <span class="project-illustration monitor" aria-hidden="true"><span class="project-glyph">&gt;_</span></span>
                 <span class="project-preview"><span class="type-tag">Projet personnel · Automatisation</span><strong class="card-title">UQAM Course Monitor</strong><span class="project-subtitle">Surveillance des places disponibles</span><span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span></span>
               </button>
-              <div class="card-details"><div class="card-details-inner project-details"><p>Script Python qui interroge l'API AJAX de l'UQAM pour détecter les places libres. Exécution automatisée 24 h/24 avec GitHub Actions et envoi d'alertes instantanées par courriel via SMTP.</p><div class="tag-row"><span>Python</span><span>API AJAX</span><span>GitHub Actions</span><span>SMTP</span></div></div></div>
+              <div class="card-details"><div class="card-details-inner project-details"><p>Script Python qui interroge l'API AJAX de l'UQAM pour détecter les places libres. Exécution planifiée avec GitHub Actions et envoi d’un courriel via SMTP lorsqu’une vérification détecte une place libre.</p><div class="tag-row"><span>Python</span><span>API AJAX</span><span>GitHub Actions</span><span>SMTP</span></div></div></div>
             </article>
             <article class="project-card expandable-card">
               <button class="card-summary project-summary" type="button" data-expand-card aria-expanded="false">
                 <span class="project-illustration rentia" aria-hidden="true"><span class="project-glyph">🏢</span></span>
-                <span class="project-preview"><span class="type-tag">Projet personnel · En développement</span><strong class="card-title">RentIA</strong><span class="project-subtitle">Plateforme intelligente de gestion locative</span><span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span></span>
+                <span class="project-preview"><span class="type-tag">Projet personnel · Conception</span><strong class="card-title">RentIA</strong><span class="project-subtitle">Conception d’une plateforme de gestion locative</span><span class="toggle-cue">Voir les détails <b aria-hidden="true">⌄</b></span></span>
               </button>
-              <div class="card-details"><div class="card-details-inner project-details"><p>Conception de l'architecture et modélisation des processus liés aux baux, requêtes et travaux de maintenance. Spécifications techniques et prototype préparant l'intégration de modules d'IA pour automatiser les suivis.</p><div class="tag-row"><span>SaaS</span><span>Architecture</span><span>Analyse d'affaires</span><span>IA</span></div></div></div>
+              <div class="card-details"><div class="card-details-inner project-details"><p>Conception de l'architecture et modélisation des processus liés aux baux, requêtes et travaux de maintenance. Spécifications techniques et prototype préparant l'intégration de modules d'IA pour automatiser les suivis.</p><div class="tag-row"><span>SaaS</span><span>Architecture</span><span>Analyse d'affaires</span><span>IA</span></div><a class="project-link" href="https://github.com/AnirHmd/RentIA">Voir les spécifications de RentIA</a></div></div>
             </article>
           </div>
         </div>
@@ -139,7 +171,7 @@
     <!-- Menu Démarrer inspiré de Windows XP. -->
     <div class="start-menu" id="start-menu" hidden>
       <div class="start-head">
-        <img src="portrait.jpg" alt="Portrait d'Anir Hamdaoui" width="52" height="52">
+        <img src="portrait-web.jpg" alt="Portrait d'Anir Hamdaoui" width="52" height="52">
         <div>
           <strong>Anir Hamdaoui</strong>
           <span>Portfolio personnel</span>
@@ -147,7 +179,7 @@
       </div>
       <div class="start-menu-columns">
         <nav class="start-primary" aria-label="Pages du portfolio">
-          <a href="index.html?skipIntro=1"><span class="start-icon">🏠</span><span><strong>Accueil</strong><small>Profil et compétences</small></span></a>
+          <a href="index.html"><span class="start-icon">🏠</span><span><strong>Accueil</strong><small>Profil et compétences</small></span></a>
           <a href="experience.html"><span class="start-icon">💼</span><span><strong>Expérience</strong><small>Mon parcours professionnel</small></span></a>
           <a href="projets.html"><span class="start-icon">💻</span><span><strong>Projets</strong><small>Mes réalisations</small></span></a>
         </nav>

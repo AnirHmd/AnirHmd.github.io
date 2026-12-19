@@ -1,5 +1,4 @@
-// Traductions de tous les textes de contenu. Les noms propres et les outils
-// (Java, Power BI, etc.) conservent leur graphie d'origine.
+// Traductions du contenu du portfolio.
 window.portfolioTranslations = {
   "Accueil": "Home",
   "Expérience": "Experience",
@@ -106,6 +105,40 @@ window.portfolioTranslations = {
   "Plateforme intelligente de gestion locative": "Intelligent rental management platform",
   "Conception de l'architecture et modélisation des processus liés aux baux, requêtes et travaux de maintenance. Spécifications techniques et prototype préparant l'intégration de modules d'IA pour automatiser les suivis.": "Designed the architecture and modelled workflows for leases, requests, and maintenance work. Technical specifications and a prototype prepare AI modules to automate follow-ups.",
   "Architecture": "Architecture",
-  "IA": "AI"
+  "IA": "AI",
+  "Analyste TI · Automatisation, systèmes et intelligence d’affaires": "IT analyst · Automation, systems and business intelligence",
+  "Baccalauréat en informatique et génie logiciel à l’UQAM · Cours terminés en décembre 2026": "Computer Science and Software Engineering at UQAM · Coursework completed December 2026",
+  "Voir mes projets": "View my projects",
+  "À la une": "Featured work",
+  "Ville de Montréal": "City of Montréal",
+  "Automatisation du reporting et tableaux de bord Power BI pour le suivi du parc informatique municipal.": "Reporting automation and Power BI dashboards to monitor the city’s device fleet.",
+  "Application Android de numérisation de reçus adaptée au Canada et au Québec.": "Android receipt scanning app adapted for Canada and Quebec.",
+  "Projet d’équipe à l’UQAM pour lire les règles de stationnement sur une carte de Montréal.": "UQAM team project for reading parking rules on an interactive map of Montréal.",
+  "Mon stage de huit mois à la Ville de Montréal m’a amené à automatiser des flux de données, à créer des tableaux de bord décisionnels et à travailler sur la gestion des terminaux. Mes projets Android prolongent ce travail sur des problèmes du quotidien.": "During my eight-month internship at the City of Montréal, I automated data workflows, built dashboards and worked on endpoint management. My Android projects apply those skills to everyday problems.",
+  "Janvier 2024 — Décembre 2026": "January 2024 — December 2026",
+  "Cours terminés · Diplomation en attente": "Coursework completed · Degree conferral pending",
+  "Démarrage en cours…": "Starting…",
+  "Passer": "Skip",
+  "Rejouer le démarrage": "Replay startup",
+  "Ville de Montréal · Direction des technologies de l’information": "City of Montréal · Information Technology Department",
+  "J’ai conçu Omnissa Bridge pour relier Omnissa Intelligence à Power BI, Excel et Power Query via une API REST et automatiser l’actualisation des rapports auparavant alimentés par des imports manuels.": "I designed Omnissa Bridge to connect Omnissa Intelligence to Power BI, Excel and Power Query through a REST API, automating report refreshes previously handled through manual imports.",
+  "J’ai publié des tableaux de bord Power BI pour suivre la migration Windows 11, la conformité BIOS/UEFI et le cycle de vie des appareils mobiles.": "I published Power BI dashboards to track the Windows 11 migration, BIOS/UEFI compliance and mobile device lifecycles.",
+  "J’ai développé des flux Power Query (M) pour normaliser et dédoublonner les données d’inventaire, puis les modéliser dans Power BI Service.": "I developed Power Query (M) workflows to standardize and deduplicate inventory data and model it in Power BI Service.",
+  "J’ai organisé les flottes iOS et Android dans Workspace ONE et migré des scripts WMIC vers PowerShell CIM, avec validation sur un groupe pilote.": "I organized iOS and Android fleets in Workspace ONE and migrated WMIC scripts to PowerShell CIM, validating the changes with a pilot group.",
+  "Implémentation de la gestion des contacts et des comptes, de l’historique des interactions et du suivi des statuts.": "Implemented contact and account management, interaction history and status tracking.",
+  "Projet personnel · Android": "Personal project · Android",
+  "Numériser ses reçus et suivre ses dépenses": "Scan receipts and track spending",
+  "L’application transforme une photo de reçu en données d’achat que l’utilisateur peut vérifier, corriger et retrouver dans son historique. La reconnaissance de texte et le stockage fonctionnent sur l’appareil.": "The app turns a receipt photo into purchase data users can review, correct and find in their history. Text recognition and storage run on the device.",
+  "J’ai adapté la version Android au Canada et au Québec : interface bilingue, devise CAD, lecture des taxes TPS/TVQ et premières règles de lecture pour des enseignes canadiennes.": "I adapted the Android app for Canada and Quebec: bilingual UI, CAD currency, GST/QST parsing and initial receipt rules for Canadian retailers.",
+  "Adaptation du projet libre de Jaime Barreto / JBGSoft": "Adapted from the open-source project by Jaime Barreto / JBGSoft",
+  "Voir Pocket Walley sur GitHub": "View Pocket Walley on GitHub",
+  "Projet universitaire · Équipe de six · Automne 2026": "University project · Team of six · Fall 2026",
+  "Application Android d’aide au stationnement à Montréal": "Android app to help drivers understand parking rules in Montréal",
+  "Notre équipe a développé une carte qui présente les statuts de stationnement, les restrictions applicables et le temps restant. L’application permet aussi de configurer un rappel Android.": "Our team built a map that shows parking status, applicable restrictions and time remaining. The app also lets drivers set an Android reminder.",
+  "J’ai contribué au traitement des données ouvertes municipales, à l’interprétation des horaires et restrictions, et à l’intégration des règles sur la carte. J’ai aussi participé à la validation des données du secteur pilote et aux tests.": "I contributed to processing municipal open data, interpreting schedules and restrictions, and integrating the rules into the map. I also helped validate pilot-area data and test the app.",
+  "Exécution planifiée avec GitHub Actions et envoi d’un courriel via SMTP lorsqu’une vérification détecte une place libre.": "Runs on a GitHub Actions schedule and sends an SMTP email when a check detects an available seat.",
+  "Script Python qui interroge l'API AJAX de l'UQAM pour détecter les places libres. Exécution planifiée avec GitHub Actions et envoi d’un courriel via SMTP lorsqu’une vérification détecte une place libre.": "Python script that checks UQAM’s AJAX API for open course seats. It runs on a GitHub Actions schedule and sends an SMTP email when a check detects an available seat.",
+  "Projet personnel · Conception": "Personal project · Design stage",
+  "Conception d’une plateforme de gestion locative": "Design of a rental management platform",
+  "Voir les spécifications de RentIA": "View the RentIA specifications"
 };
-

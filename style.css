@@ -17,7 +17,7 @@ body {
   margin: 0;
   min-height: 100vh;
 
-  background-image: url("Fond portfolio.png");
+  background-image: url("day-wallpaper.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1480,21 +1480,22 @@ body.night-mode .start-paint-link:hover {
     animation: none;
   }
 }
-/* Écran de démarrage affiché à la première ouverture de l'onglet. */
-.boot-pending body > :not(.boot-screen) {
-  visibility: hidden;
-}
-
-.boot-screen {
+/* Démarrage XP à la demande. */
+.boot-screen[open] {
   position: fixed;
   inset: 0;
-  z-index: 2000;
   display: grid;
   grid-template-rows: 9px 1fr 9px;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
   background: #050505;
   color: #fff;
   font-family: Tahoma, Arial, sans-serif;
-  visibility: visible;
 }
 
 .boot-top-line,.boot-bottom-line {
@@ -1569,7 +1570,7 @@ body.night-mode .start-paint-link:hover {
   transform: translateX(-80px);
 }
 
-.boot-running .boot-progress span {
+.boot-screen[open] .boot-progress span {
   animation: boot-loading 1.25s linear infinite;
 }
 
@@ -1585,7 +1586,165 @@ body.night-mode .start-paint-link:hover {
   color: #d7d7d7;
 }
 
-
 @media (prefers-reduced-motion: reduce) {
-  .boot-running .boot-progress span { animation: none; transform: none; }
+  .boot-screen[open] .boot-progress span { animation: none; transform: none; }
+}
+
+.boot-skip {
+  padding: .5em 1.25em;
+  border: 1px solid #88a9e5;
+  border-radius: 4px;
+  background: #143081;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.banner-actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.banner-actions a {
+  padding: .55em .8em;
+  border: 1px solid #b9d4fa;
+  border-radius: 4px;
+  background: #f4f8ff;
+  color: #173e7b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.banner-actions a + a {
+  background: #153f85;
+  color: #fff;
+}
+
+.banner-actions a:hover,
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.featured {
+  margin: 20px 0;
+}
+
+.featured h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.featured-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: 5px 8px;
+  padding: 12px;
+  border: 1px solid #c5d5ec;
+  border-radius: 6px;
+  background: linear-gradient(#f4f8ff, #fff);
+  color: #173e7b;
+  text-decoration: none;
+}
+
+.featured-card span:last-child {
+  grid-column: 2;
+  color: #364a63;
+  line-height: 1.45;
+}
+
+.featured-card:hover,
+.featured-card:focus-visible {
+  border-color: #3576ca;
+}
+
+body.night-mode .featured-card {
+  border-color: #4e6078;
+  background: #283443;
+  color: #e5efff;
+}
+
+body.night-mode .featured-card span:last-child {
+  color: #c7d6e9;
+}
+
+.featured-experience {
+  cursor: default;
+}
+
+.project-feature .project-summary {
+  cursor: default;
+}
+
+.project-feature .project-details p + p {
+  margin-top: 8px;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #164f9c;
+  font-weight: bold;
+}
+
+body.night-mode .project-link,
+body.night-mode .project-details a {
+  color: #a9d0ff;
+}
+
+.project-illustration.pocket {
+  background: linear-gradient(135deg, #1d7864, #154a49);
+}
+
+.project-illustration.park {
+  background: linear-gradient(135deg, #4388ce, #234d8b);
+}
+
+.featured-card:focus-visible,
+.banner-actions a:focus-visible,
+.boot-skip:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.project-feature:target,
+#ville-de-montreal:target {
+  outline: 2px solid #4a91ec;
+  outline-offset: 3px;
+}
+
+#coordonnees,
+.project-card[id],
+#ville-de-montreal {
+  scroll-margin-top: 16px;
+}
+
+@media (max-width: 680px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 440px) {
+  body[data-page="projets"] .project-feature .project-summary {
+    grid-template-columns: 65px minmax(0, 1fr);
+  }
+
+  body[data-page="projets"] .project-feature .project-illustration {
+    width: 65px;
+  }
+
+  .project-feature .project-glyph {
+    font-size: 31px;
+  }
 }

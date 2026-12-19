@@ -160,10 +160,15 @@ document.addEventListener('keydown', event => {
 // Le contenu replié ne doit pas être annoncé comme visible par un lecteur d'écran.
 document.querySelectorAll('.expandable-card .card-details').forEach(details => {
   details.setAttribute('aria-hidden', 'true');
+  details.inert = true;
 });
 
 // Agrandit une expérience ou un projet et replie les autres cartes.
-document.querySelectorAll('[data-expand-card]').forEach(button => {
+document.querySelectorAll('[data-expand-card]').forEach((button, index) => {
+  const details = button.closest('.expandable-card').querySelector('.card-details');
+  details.id = `card-details-${index + 1}`;
+  button.setAttribute('aria-controls', details.id);
+
   button.addEventListener('click', () => {
     const card = button.closest('.expandable-card');
     if (!card) return;
@@ -171,11 +176,14 @@ document.querySelectorAll('[data-expand-card]').forEach(button => {
     card.parentElement?.querySelectorAll('.expandable-card.is-open').forEach(openCard => {
       openCard.classList.remove('is-open');
       openCard.querySelector('[data-expand-card]')?.setAttribute('aria-expanded', 'false');
-      openCard.querySelector('.card-details')?.setAttribute('aria-hidden', 'true');
+      const openDetails = openCard.querySelector('.card-details');
+      openDetails.setAttribute('aria-hidden', 'true');
+      openDetails.inert = true;
     });
     card.classList.toggle('is-open', willOpen);
     button.setAttribute('aria-expanded', String(willOpen));
-    card.querySelector('.card-details')?.setAttribute('aria-hidden', String(!willOpen));
+    details.setAttribute('aria-hidden', String(!willOpen));
+    details.inert = !willOpen;
     if (willOpen) {
       window.setTimeout(() => card.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 180);
     }
